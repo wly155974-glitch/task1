@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>محلل درجات الطلاب</title>
+
+    <!-- ربط ملف CSS الخارجي -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="analyzer-box">
+
+        <h2>محلل درجات الطلاب المتعثرين</h2>
+
+        <p class="student-name">
+            الطالب: <strong>ولاء علي</strong>
+        </p>
+
+        <label>رقم الطالب (ID):</label>
+        <input type="text" id="studentId" placeholder="مثال: 101">
+
+        <label>الدرجة الأولى:</label>
+        <input type="number" id="grade1" placeholder="مثال: 85">
+
+        <label>الدرجة الثانية:</label>
+        <input type="number" id="grade2" placeholder="مثال: 90">
+
+        <label>الدرجة الثالثة:</label>
+        <input type="number" id="grade3" placeholder="مثال: 75">
+
+        <label>نسبة الحضور (%):</label>
+        <input type="number" id="attendance" placeholder="مثال: 80">
+
+        <button id="analyzeBtn">تحليل النتيجة</button>
+
+        <!-- تقرير الطالب -->
+        <div id="reportBox" class="report"></div>
+
+    </div>
+
+    <!-- ربط ملف JavaScript الخارجي -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,83 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: #f7eef6;
+}
+
+.analyzer-box {
+    background-color: #fffafd;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 450px;
+    margin: 30px auto;
+    box-shadow: 0 4px 12px rgba(120, 70, 110, 0.20);
+}
+
+h2 {
+    text-align: center;
+    color: #7b3f75;
+}
+
+.student-name {
+    text-align: center;
+    color: #9a5c91;
+    font-size: 17px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    color: #5e3b59;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #d8b8d3;
+    border-radius: 7px;
+    box-sizing: border-box;
+    margin-bottom: 8px;
+    background-color: #fff;
+}
+
+input:focus {
+    outline: none;
+    border-color: #b76caf;
+}
+
+button {
+    width: 100%;
+    margin-top: 15px;
+    padding: 11px;
+    background-color: #b76caf;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #8f4f87;
+}
+
+.report {
+    margin-top: 20px;
+    padding: 18px;
+    background-color: #f1dff0;
+    border-radius: 8px;
+    display: none;
+    color: #4e354a;
+}
+
+.report h3 {
+    color: #7b3f75;
+}
+
+.grade {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b04b8b;
+}
